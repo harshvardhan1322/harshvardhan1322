@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/harshvardhan1322">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=B.Tech+ECE+%40+Thapar+Institute+%F0%9F%8E%93;Building+real-time+full-stack+apps+%E2%9A%A1;Turning+raw+telemetry+into+decisions+%F0%9F%93%8A;TypeScript+%7C+React+%7C+Node+%7C+Python+%7C+SQL;Open+to+full-time+SDE+%26+Data+roles+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Building+real-time+full-stack+apps+%E2%9A%A1;Turning+raw+telemetry+into+decisions+%F0%9F%93%8A;TypeScript+%7C+React+%7C+Node+%7C+Python+%7C+SQL;Open+to+full-time+SDE+%26+Data+roles+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
