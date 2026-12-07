@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="55%" stop-color="#0d1330"/>
+      <stop offset="100%" stop-color="#0a1a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="45%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .tw { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity:.15 } 50% { opacity:.9 } }
+    .o1 { animation: f1 14s ease-in-out infinite; }
+    .o2 { animation: f2 18s ease-in-out infinite; }
+    .o3 { animation: f1 22s ease-in-out infinite reverse; }
+    @keyframes f1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(90px,30px) } }
+    @keyframes f2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-110px,-20px) } }
+    .fade { animation: fade 1.4s ease-out both; }
+    .fade2 { animation: fade 1.4s .4s ease-out both; }
+    .fade3 { animation: fade 1.4s .8s ease-out both; }
+    @keyframes fade { from { transform: translateY(14px) } to { transform: translateY(0) } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity:0 } }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes scan { from { transform: translateX(-400px) } to { transform: translateX(1600px) } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle class="o1" cx="210" cy="90" r="150" fill="#6366f1" opacity=".45" filter="url(#blur)"/>
+    <circle class="o2" cx="1000" cy="250" r="170" fill="#06b6d4" opacity=".35" filter="url(#blur)"/>
+    <circle class="o3" cx="640" cy="330" r="120" fill="#a855f7" opacity=".30" filter="url(#blur)"/>
+    <circle cx="673" cy="87" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:4.0s;animation-delay:0.3s"/><circle cx="1107" cy="58" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.7s;animation-delay:3.6s"/><circle cx="449" cy="29" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.3s;animation-delay:0.3s"/><circle cx="195" cy="292" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:2.2s;animation-delay:2.3s"/><circle cx="467" cy="308" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.7s;animation-delay:1.6s"/><circle cx="462" cy="33" r="1" fill="#c7d2fe" class="tw" style="animation-duration:2.9s;animation-delay:0.6s"/><circle cx="251" cy="302" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.7s;animation-delay:2.7s"/><circle cx="221" cy="307" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.1s;animation-delay:2.2s"/><circle cx="138" cy="298" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.9s;animation-delay:2.0s"/><circle cx="1098" cy="228" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.4s;animation-delay:3.7s"/><circle cx="750" cy="163" r="1" fill="#c7d2fe" class="tw" style="animation-duration:4.4s;animation-delay:2.8s"/><circle cx="509" cy="51" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.6s;animation-delay:3.5s"/><circle cx="929" cy="157" r="1" fill="#c7d2fe" class="tw" style="animation-duration:2.4s;animation-delay:1.7s"/><circle cx="710" cy="87" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:3.3s;animation-delay:3.8s"/><circle cx="168" cy="295" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.0s;animation-delay:1.4s"/><circle cx="1027" cy="306" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:2.2s;animation-delay:0.4s"/><circle cx="562" cy="252" r="1" fill="#c7d2fe" class="tw" style="animation-duration:2.2s;animation-delay:2.8s"/><circle cx="922" cy="155" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:4.7s;animation-delay:1.4s"/><circle cx="955" cy="191" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.8s;animation-delay:2.0s"/><circle cx="456" cy="157" r="1" fill="#c7d2fe" class="tw" style="animation-duration:4.2s;animation-delay:1.6s"/><circle cx="1026" cy="51" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.3s;animation-delay:2.2s"/><circle cx="290" cy="230" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:4.1s;animation-delay:3.9s"/><circle cx="789" cy="128" r="1" fill="#c7d2fe" class="tw" style="animation-duration:2.2s;animation-delay:0.6s"/><circle cx="487" cy="16" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:4.5s;animation-delay:0.7s"/><circle cx="587" cy="12" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.3s;animation-delay:1.5s"/><circle cx="1169" cy="173" r="1" fill="#c7d2fe" class="tw" style="animation-duration:4.1s;animation-delay:2.1s"/><circle cx="120" cy="243" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:3.2s;animation-delay:1.6s"/><circle cx="996" cy="215" r="1" fill="#c7d2fe" class="tw" style="animation-duration:2.6s;animation-delay:3.9s"/><circle cx="912" cy="93" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.0s;animation-delay:0.2s"/><circle cx="10" cy="300" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.6s;animation-delay:3.8s"/><circle cx="62" cy="46" r="1" fill="#c7d2fe" class="tw" style="animation-duration:3.8s;animation-delay:0.6s"/><circle cx="526" cy="187" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.4s;animation-delay:0.5s"/><circle cx="1009" cy="248" r="1.8" fill="#c7d2fe" class="tw" style="animation-duration:3.5s;animation-delay:0.3s"/><circle cx="219" cy="185" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.4s;animation-delay:2.8s"/><circle cx="1067" cy="21" r="1" fill="#c7d2fe" class="tw" style="animation-duration:4.9s;animation-delay:2.1s"/><circle cx="310" cy="288" r="1" fill="#c7d2fe" class="tw" style="animation-duration:4.3s;animation-delay:1.2s"/><circle cx="196" cy="143" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:4.7s;animation-delay:1.4s"/><circle cx="466" cy="282" r="1.4" fill="#c7d2fe" class="tw" style="animation-duration:3.9s;animation-delay:2.5s"/>
+    <rect class="scan" x="0" y="0" width="260" height="2" fill="url(#accent)" opacity=".7"/>
+    <g text-anchor="middle">
+      <text class="fade" x="600" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#818cf8" letter-spacing="4">&lt; HELLO WORLD /&gt;</text>
+      <text class="fade" x="600" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#name)">Harshvardhan Singh Shekhawat</text>
+      <text class="fade2" x="600" y="205" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1" letter-spacing="1">Full-Stack Developer  ·  Data Analyst  ·  Software Engineer</text>
+    </g>
+    <g class="fade3">
+      <rect x="330" y="240" width="540" height="46" rx="12" fill="#0b1224" stroke="url(#accent)" stroke-opacity=".8"/>
+      <circle cx="354" cy="263" r="5" fill="#f87171"/>
+      <circle cx="372" cy="263" r="5" fill="#fbbf24"/>
+      <circle cx="390" cy="263" r="5" fill="#34d399"/>
+      <text x="414" y="269" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#e2e8f0"><tspan fill="#22d3ee">~$</tspan> building real-time apps &amp; data stories</text>
+      <rect class="cur" x="840" y="254" width="9" height="19" fill="#22d3ee"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="338" rx="22" fill="none" stroke="url(#accent)" stroke-opacity=".35"/>
+</svg>

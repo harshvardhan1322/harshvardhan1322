@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="55%" stop-color="#0d1330"/>
+      <stop offset="100%" stop-color="#0a1a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="lineL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .p { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    .dot { animation: run 4s linear infinite; }
+    @keyframes run { from { transform: translateX(0) } to { transform: translateX(380px) } }
+    .dot2 { animation: run2 4s linear infinite; }
+    @keyframes run2 { from { transform: translateX(0) } to { transform: translateX(-380px) } }
+  </style>
+  <rect class="p" x="40" y="44" width="380" height="2" fill="url(#lineL)"/>
+  <rect class="p" x="780" y="44" width="380" height="2" fill="url(#lineR)"/>
+  <circle class="dot" cx="40" cy="45" r="3" fill="#a5b4fc"/>
+  <circle class="dot2" cx="1160" cy="45" r="3" fill="#67e8f9"/>
+  <rect x="440" y="15" width="320" height="60" rx="30" fill="url(#bg)" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="600" y="54" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f1f5f9">
+    <tspan fill="#818cf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">&lt;</tspan> Tech Stack <tspan fill="#22d3ee" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">/&gt;</tspan>
+  </text>
+</svg>
