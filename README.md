@@ -10,12 +10,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harshvardhan1322&label=Profile%20views&color=4f46e5&style=flat-square" alt="profile views" />
-  <a href="https://github.com/harshvardhan1322?tab=followers"><img src="https://img.shields.io/github/followers/harshvardhan1322?label=Followers&style=flat-square&color=06b6d4" alt="followers" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-22c55e?style=flat-square" alt="open to work" />
-</p>
-
 <br/>
 
 <p align="center">
